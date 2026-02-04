@@ -1,0 +1,40 @@
+{
+  "name": "tango-es6-guid-generator",
+  "version": "1.0.0",
+  "description": "Simple ES6 JavaScript GUID Generator",
+  "main": "tango-es6-guid-generator.js",
+  "type": "module",
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules npx jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TangoGibbons/ES6-Guid-Generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TangoGibbons/ES6-Guid-Generator/issues"
+  },
+  "keywords": [
+    "es6",
+    "javascript",
+    "node",
+    "nodejs",
+    "GUID",
+    "guid",
+    "generator",
+    "random",
+    "null",
+    "simple",
+    "TangoGibbons",
+    "Tango"
+  ],
+  "author": "Tom Gibbons",
+  "license": "MIT",
+  "homepage": "https://github.com/TangoGibbons/ES6-Guid-Generator#readme",
+  "devDependencies": {
+    "jest": "30.2.0"
+  }
+}
